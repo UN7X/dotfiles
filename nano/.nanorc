@@ -1,0 +1,20 @@
+include "/usr/share/nano/*.nanorc"
+include "/usr/share/nano/extra/*.nanorc"
+
+
+set linenumbers
+set constantshow
+set indicator
+set mouse
+set softwrap
+set autoindent
+set tabstospaces
+set tabsize 4
+set historylog
+set backup
+
+set regexp
+set casesensitive
+
+set minibar
+set guidestripe 100
